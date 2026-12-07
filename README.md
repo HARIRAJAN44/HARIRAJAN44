@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://port-folio-hari-1f3d.vercel.app"><img src="https://img.shields.io/badge/Portfolio_Console-Live-10B981?style=for-the-badge&logo=vercel&logoColor=090a10" alt="Portfolio"/></a>
+<a href="https://harirajan.site/"><img src="https://img.shields.io/badge/Portfolio_Console-Live-10B981?style=for-the-badge&logo=github&logoColor=090a10" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/harirajan44"><img src="https://img.shields.io/badge/LinkedIn-harirajan44-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:harirajan.n2005@gmail.com"><img src="https://img.shields.io/badge/Email-harirajan.n2005%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://img.shields.io/badge/Location-Pondicherry%2C%20India-F59E0B?style=for-the-badge&logo=googlemaps&logoColor=090a10" alt="Location"/>
@@ -29,7 +29,7 @@ location: "Pondicherry, India"
 open_to: ["Python Developer", "Backend Developer", "Full-Stack Developer", "Software Developer"]
 ```
 
-Passionate **Python Programmer** and **Backend Web Developer** with hands-on experience building full-stack web applications using **React, Django, MySQL, and PHP**. Skilled in designing and integrating **RESTful APIs**, relational database management, cross-platform **React Native (Expo)** Android apps, and **Deep Learning / Computer Vision** systems.
+I build Python APIs, React interfaces, and Android apps. **DeepGuard** inspects images for signs of AI generation, and **VeriGram** shows its findings in a social feed. **AI Study Room** brings friends into the same timed interview session, while **LeetCode Contest Validator** helps instructors check participation from an Excel roster.
 
 - 🔧 **Core Focus**: Clean, maintainable backend architectures, REST APIs, and full-stack integration
 - 💼 **Experience**: Web Developer Intern at **AAHA Solutions, Pondicherry** (Dec 2024)
@@ -98,21 +98,26 @@ Passionate **Python Programmer** and **Backend Web Developer** with hands-on exp
 
 ## 🚀 Featured Projects & Repositories
 
+[Browse the portfolio](https://harirajan.site/#projects) · [Portfolio source](https://github.com/HARIRAJAN44/HARIRAJAN44.github.io)
+
 | # | Project | Stack | Highlights & Links |
 |---|---|---|---|
 | 01 | **[DeepFake Detection (Ensemble)](https://github.com/HARIRAJAN44/deep-fake-full-project)** | `Python` `Deep Learning` `CV` | Multi-model ensemble analyzing color mismatch, face shape, and texture to detect manipulated faces |
-| 02 | **[Local Interview AI](https://github.com/HARIRAJAN44/local_interview_ai)** | `TypeScript` `Ollama` `Local LLM` | Local-first offline mock interview studio simulating 5 rounds — **[Live Site](https://harirajan44.github.io/local_interview_ai/)** |
-| 03 | **[IndiaFreelancing](https://github.com/HARIRAJAN44/indiafreelancing)** | `React` `Node.js` `MongoDB` | Full-stack Indian freelancing platform with AI matching — **[Live Site](https://harirajan44.github.io/indiafreelancing/)** |
-| 04 | **[Keystone CCMS](https://github.com/HARIRAJAN44/contact-credential-management-system)** | `React` `Django` `MySQL 8.0` | Contact & Credential Management System with JWT auth and **AES-256-GCM** encrypted storage |
+| 02 | **[Local Interview AI](https://github.com/HARIRAJAN44/local_interview_ai)** | `TypeScript` `Ollama` `Local LLM` | Local-first offline mock interview studio simulating 5 rounds — **[Live Site](https://harirajan.site/local_interview_ai/)** |
+| 03 | **[IndiaFreelancing](https://github.com/HARIRAJAN44/indiafreelancing)** | `React` `Node.js` `MongoDB` | Full-stack Indian freelancing platform with AI matching — **[Live Site](https://harirajan.site/indiafreelancing/)** |
+| 04 | **[Keystone CCMS](https://github.com/HARIRAJAN44/contact-credential-management-system)** | `React` `Django` `MySQL 8.0` | Contact & Credential Management System with JWT auth and **AES-256-GCM** encrypted storage — **[Open sign-in page](https://harirajan.site/contact-credential-management-system/)** |
 | 05 | **[MICER — Live Bluetooth Mic](https://github.com/HARIRAJAN44/micrr)** | `TypeScript` `React Native` `Expo` | Turns phone + Bluetooth speaker into a live wireless mic — **[Download Android APK](https://expo.dev/artifacts/eas/5N0St4hFaoR8_9wZsg4gdpQr1JS8n_cRvWYlMxJe0PI.apk)** |
 | 06 | **[ECSA Semantic Communication](https://github.com/HARIRAJAN44/Entropy-Coded-Semantic-Attention-for-Dual-Stream-Object-Aware-Maritime-Image-Transmission)** | `Python` `PyTorch` `AI Research` | Dual-stream object-aware maritime image transmission *(Journal Paper Publication — Ongoing)* |
 | 07 | **[Audit Analytics Red-Flag System](https://github.com/HARIRAJAN44/Audit-Analytics-Red-Flag-Detection-System)** | `Python` `Data Analytics` | Financial audit analytics pipeline that cleans transactional data and flags high-risk anomalies |
-| 08 | **[Easy Drop (LAN Drop)](https://github.com/HARIRAJAN44/easy-drop)** | `JavaScript` `Node.js` `Tunnel` | Cross-device file drop over LAN & public tunnel — **[Live UI](https://harirajan44.github.io/easy-drop/)** |
-| 09 | **[Automatic Rotating Display](https://github.com/harirajan44)** | `IoT` `Motion Sensors` `Embedded` | Smart retail advertising display that automatically rotates toward nearby users |
-| 10 | **[DeepGuard](https://github.com/HARIRAJAN44/deep_guard)** | `Python` `React` `Forensics` | Probabilistic forensic API & platform for AI image detection — **[Live Site](https://harirajan44.github.io/deep_guard/)** |
+| 08 | **[Easy Drop (LAN Drop)](https://github.com/HARIRAJAN44/easy-drop)** | `JavaScript` `Node.js` `Tunnel` | File sharing over LAN or a public tunnel. Transfers require a running Easy Drop server — **[Live UI](https://harirajan.site/easy-drop/)** |
+| 09 | **Automatic Rotating Display** | `IoT` `Motion Sensors` `Embedded` | Smart retail advertising display that automatically rotates toward nearby users |
+| 10 | **[DeepGuard](https://github.com/HARIRAJAN44/deep_guard)** | `Python` `React` `Forensics` | Assesses images using provenance, EXIF metadata, and a five-model ensemble — **[Live Site](https://harirajan.site/deepguard/)** |
 | 11 | **[LeetCode Contest Validator](https://github.com/HARIRAJAN44/leetcode-validator)** | `Android App` `React Native` `Expo` | Standalone Android app tracking student LeetCode Weekly Contest participation from Excel rosters |
-| 12 | **[LeetCode Academy Monitor](https://github.com/HARIRAJAN44/leetcode-monitoring)** | `JavaScript` `GraphQL` `Pages` | Responsive academy contest dashboard — **[Live Website](https://harirajan44.github.io/leetcode-monitoring/)** |
-| 13 | **[Auto Push](https://github.com/HARIRAJAN44/auto_push)** | `TypeScript` `Next.js` `GitHub` | Utility to automatically push and sync public repositories to your GitHub account |
+| 12 | **[LeetCode Academy Monitor](https://github.com/HARIRAJAN44/leetcode-monitoring)** | `JavaScript` `GraphQL` `Pages` | Responsive academy contest dashboard — **[Live Website](https://harirajan.site/leetcode-monitoring/)** |
+| 13 | **[Auto Push](https://github.com/HARIRAJAN44/auto_push)** | `TypeScript` `Next.js` `GitHub` | Copy a public repository to your GitHub account — **[Open tool](https://harirajan.site/auto_push/)** |
+| 14 | **[VeriGram](https://github.com/HARIRAJAN44/verigram)** | `React` `Django` `MySQL` | A social feed that sends uploaded images to DeepGuard. Readers can inspect the assessment, confidence score, and supporting evidence on a post. |
+| 15 | **[AI Study Room](https://github.com/HARIRAJAN44/ai-study-room)** | `React Native` `TypeScript` `Cloudflare Workers` `Durable Objects` | An Android app where friends answer the same interview question on a shared timer, compare rubric scores, and review topics to practice. |
+| 16 | **[Mobile Application Development Lab](https://github.com/HARIRAJAN44/MAD_LAB)** | `Java` `Android` | Ten Java exercises for Android, including a sensor service, XML and JSON parsing, text-to-speech, and a Google Maps activity. |
 
 ---
 
@@ -152,24 +157,9 @@ Passionate **Python Programmer** and **Backend Web Developer** with hands-on exp
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub activity
 
-<div align="center">
-<a href="https://github.com/harirajan44">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=harirajan44&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=090a10&title_color=10b981&icon_color=f59e0b&text_color=f1f5f9&border_radius=12" alt="GitHub Stats"/>
-</a>
-<a href="https://github.com/harirajan44">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harirajan44&layout=compact&hide_border=true&bg_color=090a10&title_color=10b981&text_color=f1f5f9&langs_count=8&border_radius=12" alt="Top Languages"/>
-</a>
-</div>
-
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=harirajan44&hide_border=true&background=090a10&ring=10b981&fire=f59e0b&currStreakLabel=10b981&sideLabels=34d399&dates=94a3b8&currStreakNum=f1f5f9&sideNums=f1f5f9&stroke=121520&border_radius=12" alt="GitHub Streak"/>
-</div>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=harirajan44&bg_color=090a10&color=10b981&line=10b981&point=f59e0b&area=true&hide_border=true" alt="Activity Graph"/>
-</div>
+[Contribution calendar and recent activity](https://github.com/HARIRAJAN44?tab=overview) · [Public repositories](https://github.com/HARIRAJAN44?tab=repositories)
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090a10,50:059669,100:10b981&height=110&section=footer" width="100%" alt="Footer Wave"/>
